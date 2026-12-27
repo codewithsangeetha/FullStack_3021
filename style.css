@@ -1,1 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080707;
+    color: #f8f2f3;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+}
+
+.logo b {
+    color: #d98c9d;
+    font-weight: 400;
+}
+
+.code-icon {
+    color: #e9a0ae;
+    font-family: monospace;
+    font-size: 40px;
+    border-right: 1px solid #b77c89;
+    padding-right: 22px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e8e0e1;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    padding: 8px 27px;
+    border-right: 1px solid #777;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #efa2b0;
+}
+
+nav a.active {
+    border-bottom: 2px solid #e99aaa;
+}
+
+nav .github {
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: calc(100vh - 145px);
+    position: relative;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    align-items: center;
+    padding: 30px 4.5% 60px;
+    overflow: hidden;
+}
+
+/* BACKGROUND GEOMETRY */
+
+.background-design {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.block {
+    position: absolute;
+    background: linear-gradient(135deg, #58001d, #85002d);
+}
+
+.block-one {
+    width: 29%;
+    height: 45%;
+    top: -12%;
+    left: 5.5%;
+}
+
+.block-two {
+    width: 23%;
+    height: 110%;
+    top: -5%;
+    left: 28%;
+    opacity: 0.9;
+}
+
+.block-three {
+    width: 21%;
+    height: 65%;
+    top: 20%;
+    left: 39%;
+    background: linear-gradient(145deg, #290009, #480013);
+    z-index: 1;
+}
+
+.glow {
+    position: absolute;
+    width: 390px;
+    height: 240px;
+    top: 38%;
+    left: 8%;
+    background: #f5a0aa;
+    filter: blur(100px);
+    opacity: 0.65;
+}
+
+/* LEFT CONTENT */
+
+.left-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 42px;
+    background: #82002c;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    border-radius: 12px;
+    box-shadow: 0 0 35px rgba(239, 130, 153, 0.35);
+    transition: 0.3s;
+    margin-bottom: 110px;
+}
+
+.explore-btn:hover {
+    background: #a0003a;
+    transform: translateY(-4px);
+    box-shadow: 0 0 45px rgba(239, 130, 153, 0.5);
+}
+
+.explore-btn span {
+    font-size: 26px;
+}
+
+.student-details {
+    border-left: 3px solid #e9a0ae;
+    padding-left: 30px;
+}
+
+.student-details h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.student-details p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-style: italic;
+    line-height: 1.6;
+    color: #e4d9dc;
+}
+
+/* RIGHT CONTENT */
+
+.right-content {
+    position: relative;
+    z-index: 3;
+    padding-left: 8%;
+    margin-top: -30px;
+}
+
+.right-content h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 5.5vw, 82px);
+    font-weight: 400;
+    line-height: 0.98;
+    letter-spacing: -2px;
+    white-space: nowrap;
+}
+
+.right-content h1 span {
+    color: #e6a0ae;
+}
+
+.divider {
+    width: 95%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e8a0ad, transparent);
+    margin: 35px 0 18px;
+    text-align: center;
+}
+
+.divider span {
+    display: inline-block;
+    background: #090607;
+    color: #efa0af;
+    font-size: 25px;
+    padding: 0 12px;
+    transform: translateY(-15px);
+}
+
+.tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 31px;
+    font-style: italic;
+    letter-spacing: 4px;
+    text-align: center;
+    color: #f5e8eb;
+    margin-right: 5%;
+}
+
+/* FOOTER */
+
+footer {
+    min-height: 75px;
+    border-top: 1px solid #9d6874;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 4%;
+    color: #e2d7da;
+    font-size: 12px;
+    letter-spacing: 3px;
+    position: relative;
+    z-index: 4;
+}
+
+footer span:first-child {
+    color: #e9a0ae;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        padding: 25px 5%;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 17px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 65px;
+        padding: 60px 7%;
+    }
+
+    .right-content {
+        grid-row: 1;
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .right-content h1 {
+        white-space: normal;
+        font-size: clamp(43px, 9vw, 75px);
+    }
+
+    .left-content {
+        grid-row: 2;
+    }
+
+    .explore-btn {
+        margin-bottom: 60px;
+    }
+
+    .block-three {
+        display: none;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .right-content h1 {
+        font-size: 42px;
+    }
+
+    .tagline {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .student-details p {
+        font-size: 18px;
+    }
+
+    .explore-btn {
+        padding: 16px 22px;
+        font-size: 17px;
+    }
+}
